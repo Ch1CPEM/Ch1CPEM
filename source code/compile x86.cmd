@@ -1,0 +1,1 @@
+@echo off & dotnet clean && cls & dotnet publish -c Release -r win-x86 --self-contained false -p:PublishSingleFile=true & pause
